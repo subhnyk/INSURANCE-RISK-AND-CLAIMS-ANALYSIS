@@ -1,0 +1,42 @@
+# Power BI temporary / local files
+*.tmp
+*.temp
+*.pbit
+~$*
+
+# Power BI backup files
+*.bak
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# macOS files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
+
+# Build/output folders
+dist/
+build/
+
+# Temporary exports
+exports/
+temp/
